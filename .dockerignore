@@ -1,0 +1,33 @@
+# Build e dependências
+bin/
+obj/
+out/
+*.log
+*.vspscc
+
+# Configurações locais
+.vs/
+.idea/
+*.user
+*.suo
+*.dbmdl
+*.jfm
+
+# Sistema operacional
+*.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
+Dockerfile*
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Arquivos temporários
+*.swp
+*.tmp
+*.bak
+*.ncrunch*
